@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "revision": "6f958116c7fe47f5a462def3901e8110",
+  "entries": [
+    {
+      "id": "9a363bb0c62b4025b13c3a151ca3e770",
+      "section": "log",
+      "date": "2026-12-27",
+      "title": "2.2.1 · Pick a cursor in the lobby",
+      "body": "Open Settings from the main menu and look for Cursor. You can preview five designs in one row. Pick the paper plane or the pencil, then move the pointer across the menu to see how it feels.\n\nTo switch back, choose the default pointer in the same row.\n\n[中文]\n2.2.1 · 在大厅换一个鼠标指针\n从主菜单打开 Settings，找到 Cursor。一排五种指针，可以直接看图挑。选一架纸飞机，或者一支铅笔，再把鼠标移到菜单上试试手感。\n\n想换回去，在同一排选默认指针就好。"
+    },
+    {
+      "id": "9d885155d79e428283f39b19d2602623",
+      "section": "log",
+      "date": "2026-12-20",
+      "title": "2.1.19 · Check the height of your next jump",
+      "body": "When you build a Parkour course, a grid shows the plane where you’re about to place a piece. The ruler beside it shows the difference in height from the reference platform.\n\nTry moving the next platform up a little. You can check the height change before placing it, then run the jump yourself.\n\n[中文]\n2.1.19 · 放下跳台前，先看看高度差\n搭建 Parkour 赛道时，网格会标出设施将要放置的平面。旁边的标尺会告诉你，它和参考平台差了多高。\n\n试着把下一个跳台抬高一点，先看标尺上的变化，再放下跳台，自己跑一遍试试。"
+    },
+    {
+      "id": "7f7435ff75fa509199e8310698da66da",
+      "section": "news",
+      "date": "2025-08-01",
+      "title": "Steam Playtest",
+      "body": "[Legacy]\nPlayers could try Random Realm through Steam Playtest.\n\n[中文]\nSteam 测试版上线\n玩家可以通过 Steam 测试版体验 Random Realm 了。"
+    },
+    {
+      "id": "d6028978223059529a894c064968d9a0",
+      "section": "news",
+      "date": "2025-12-01",
+      "title": "Looking for Teammates",
+      "body": "[Legacy]\n[Until 2026-02]\nWe started looking for people who wanted to make this game with us.\n\n[中文]\n寻找开发伙伴\n我们开始寻找愿意一起做这款游戏的伙伴。"
+    },
+    {
+      "id": "0688f9e70f705cac9840cc0023a2dd30",
+      "section": "news",
+      "date": "2026-04-01",
+      "title": "Developer Space",
+      "body": "[Legacy]\nThe first version of Developer Space took shape inside the game.\n\n[中文]\n开发者空间雏形\n游戏里的开发者空间有了最初的模样。"
+    },
+    {
+      "id": "2e232498b8fb56c294a975fc0170f3c3",
+      "section": "news",
+      "date": "2026-09-01",
+      "title": "First Collaboration Plan",
+      "body": "[Legacy]\n[Until 2026-10]\nWe put our plans for working together in writing for the first time.\n\n[中文]\n第一份正式协作计划\n我们第一次把彼此如何分工、怎样配合写成了一份正式计划。"
+    },
+    {
+      "id": "4083106f814e50cebfae5271b45f2b2a",
+      "section": "news",
+      "date": "2026-11-01",
+      "title": "Building Together",
+      "body": "[Legacy]\nWe began developing Random Realm as a team.\n\n[中文]\n团队共同开发\n我们开始以团队的方式共同开发 Random Realm。"
+    },
+    {
+      "id": "9457e02df96f5678b114624a838a5be3",
+      "section": "news",
+      "date": "2026-11-01",
+      "title": "First Parkour Course",
+      "body": "[Legacy]\nFor the first time, players could run a complete course from start to finish.\n\n[中文]\n第一条完整跑酷赛道\n玩家第一次可以从起点出发，一路跑到终点。"
+    },
+    {
+      "id": "80181b85b30b55d5a762c0558e773181",
+      "section": "news",
+      "date": "2026-12-01",
+      "title": "Official Website",
+      "body": "[Legacy]\nRandom Realm now had a home on the web where people could learn about the game.\n\n[中文]\n官方网站建成\n从这个月起，大家可以通过官网了解 Random Realm。"
+    },
+    {
+      "id": "92e302379bd05073b8e95b240ef16b8c",
+      "section": "featured",
+      "date": "2026-12-30",
+      "title": "What Random Realm Stands For",
+      "body": "A community.\n\nWe are a group of people with dreams of our own and a shared vision for the future.\n\nThis game is where we meet, connect, and help each other bring our ideas to life.\n\nWe dream big, stay grounded, and start with what we can do today.\n\n[中文]\n这个游戏代表什么\n一个社区。\n\n我们是一群各自怀揣梦想，也对未来有着共同愿景的人。\n\n这个游戏是我们相遇、建立联系、帮助彼此实现想法的地方。\n\n我们怀抱远大的理想，脚踏实地，从今天能够做到的事情开始。"
+    },
+    {
+      "id": "77582a4076bb4fc1956c763c9131a28a",
+      "section": "featured",
+      "date": "2026-12-30",
+      "title": "How We See AI",
+      "body": "We see AI as an ordinary tool.\n\nThe ideas, vision, and core design of this game come from us. We use AI to help with repetitive tasks, early prototypes, and other parts of development.\n\nWe want AI to be something everyone can afford and no one feels pressured to use.\n\nWhether you use AI or not, you are welcome here.\n\n[中文]\n我们如何看待 AI\n我们把 AI 看作一种普通的工具。\n\n游戏的想法、愿景和核心设计来自我们自己。我们使用 AI 辅助重复性劳动、早期原型制作以及其他开发工作。\n\n我们希望 AI 成为每个人都用得起，同时也没有人会感到被迫使用的工具。\n\n无论你是否使用 AI，这里都欢迎你。"
+    },
+    {
+      "id": "8f4539382a5647f4a20b92d372df6d73",
+      "section": "featured",
+      "date": "2026-12-30",
+      "title": "Trust",
+      "body": "Why should you trust us?\n\nYou can take your time and see for yourself.\n\nWe've been working on this project for over a year. You can look through our history, try the game, explore our plans, and talk directly to members of our community.\n\nI'm also happy to introduce the project, answer your questions through a Q&A, or have a voice call with you. Even a video call is possible if needed, although it's rarely necessary.\n\nI've spent a great deal of time thinking through the game, development, collaboration, resources, potential challenges, and our long-term direction. I have a comprehensive plan for this project.\n\nUltimately, trust is something we earn through what we do.\n\n[中文]\n信任\n为什么你可以信任我们？\n\n你可以花一些时间，通过自己的方式去了解和验证。\n\n这个项目已经持续开发了一年多。你可以翻看我们的历史、体验游戏、了解我们的计划，也可以随时与社区成员直接交流。\n\n我也很乐意为你介绍这个项目，通过 Q&A 回答你的疑问，或者与你进行语音通话。如果确实有需要，甚至可以进行视频通话，尽管通常没有这个必要。\n\n我花了大量时间思考游戏设计、开发方式、团队协作、资源、潜在挑战以及长期发展方向。我为这个项目制定了一套完整的计划。\n\n最终，信任需要我们通过实际行动去赢得。"
+    }
+  ]
+}

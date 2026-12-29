@@ -69,15 +69,17 @@ figcaption{justify-content:space-between;padding:18px 0 0 3px;gap:12px}
 .ticks{display:flex;gap:6px;margin-top:10px}
 .ticks i{height:3px;width:15px;background:#c9bdd3;border-radius:5px;transition:width .2s}
 .ticks .here{background:var(--violet);width:28px}
-.community{background:linear-gradient(90deg,#141933fa,#1c274be6 32%,#18244710 78%),url('/media/lake.jpg') center 65% /cover;color:#fffaf4;padding:clamp(68px,6.2vw,120px) 0}
+.community{background:linear-gradient(90deg,#141933fa,#1c274be6 max(32%,460px),#18244710 78%),url('/media/lake.jpg') center 65% /cover;color:#fffaf4;padding:clamp(68px,6.2vw,120px) 0}
 .community .eyebrow{color:var(--sand)}
 .community p:not(.eyebrow){color:#f9f7ff;max-width:440px;text-wrap:pretty}
 .community p a{color:var(--sand);text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
 .community p a:hover{color:white}
 .links{margin-top:26px;gap:14px;flex-wrap:wrap}
-.profiles{display:flex;flex-wrap:wrap;align-items:center;column-gap:28px;margin-top:32px;max-width:404px}
-.profiles h3{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 4px;font-size:14px;font-weight:600;color:var(--sand)}
+.profiles{display:flex;flex-wrap:wrap;align-items:center;column-gap:28px;margin-top:38px;max-width:464px}
+.profiles h3{display:flex;align-items:center;gap:18px;width:100%;margin:0;font:600 clamp(26px,2.2vw,32px)/1.25 var(--serif);letter-spacing:-.02em;color:var(--sand)}
 .profiles h3:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#ffe2a066,transparent)}
+.profiles p:not(.eyebrow){width:100%;max-width:none;margin-top:10px;font-size:16px;line-height:1.65}
+.profiles p:last-of-type{margin-bottom:8px}
 .profiles a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:15px;font-weight:600}
 .profiles a:hover,.profiles a:focus-visible{color:var(--sand);text-decoration:underline;text-underline-offset:4px}
 .profiles svg{width:21px;height:21px}
@@ -105,7 +107,7 @@ body:has(dialog[open]){overflow:hidden}
  #toggle{display:flex}.bar{height:62px;width:91%}nav{display:none;position:absolute;top:100%;height:auto;padding:10px 18px 18px;left:0;width:100%;transform:none;background:var(--navy);border-radius:0 0 16px 16px;box-shadow:0 20px 38px #10112630}
  nav.open{display:flex;justify-content:space-evenly;gap:7px}nav a{padding:13px 6px}nav a[aria-current]:before{display:none}
  .split{display:block;max-width:660px}.gallery{margin:42px 0 0 7px}
- .community{background-image:linear-gradient(90deg,#171c36f2,#172245cf 60%,#11163370),url('/media/lake.jpg')}
+ .community{background-image:linear-gradient(90deg,#171c36f2,#172245cf 60%,#111633ad),url('/media/lake.jpg')}
 }
 @media(max-width:730px){
  .brand{font-size:19px;gap:6px}.brand img{width:28px;height:28px}.tools{gap:0}#copy{margin:0;min-width:37px}#copy:before{display:none}
@@ -122,6 +124,7 @@ body:has(dialog[open]){overflow:hidden}
  footer{font-size:12px}.links{gap:9px}
 }
 @media(max-width:385px){
+ nav.open{display:grid;grid-template-columns:1fr 1fr}
  .bar{width:96%}.brand{font-size:17px}.brand img{width:24px}
  .btn{padding:12px 10px;font-size:13px}.hero-actions,.links{gap:6px}
  .profiles{column-gap:12px}.profiles a{font-size:13px;gap:5px}.profiles svg{width:18px;height:18px}

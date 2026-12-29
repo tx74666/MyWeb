@@ -51,11 +51,18 @@ function language() {
     if (el.hasAttribute('title')) el.title = value;
   }
   showShot(shot);
+  document.dispatchEvent(new Event('languagechange'));
 }
 language();
 $('#language').onclick = () => {
+  const current = $('#menu [aria-current]');
+  const section = $(current.hash);
+  const before = section.getBoundingClientRect().top;
   zh = !zh;
   language();
+  // Translated captions and paragraphs above the reader can change height.
+  if (section !== document.body)
+    window.scrollBy({top:section.getBoundingClientRect().top - before, behavior:'instant'});
   try { localStorage.setItem('rr.language', zh ? 'zh' : 'en'); } catch {}
 };
 $('#next').onclick = () => showShot(shot + 1);
