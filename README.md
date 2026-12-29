@@ -4,7 +4,7 @@ Violet Meteor Studio's public game portal. The English and Simplified Chinese pa
 
 ## Preview
 
-Run `npx wrangler@4 dev --local` from the repository root. Open the local URL printed by Wrangler. Check the redirect from the root, language selection, film playback, five screenshots, the island editor and the Steam links at desktop and mobile widths.
+Run `npx wrangler@4 dev --local` from the repository root. Open the local URL printed by Wrangler. Check the redirect from the root, navigation between Home, About and Community, language selection, film playback, five screenshots and the Steam links at desktop and mobile widths.
 
 ## Deployment
 
@@ -12,4 +12,4 @@ Cloudflare Workers Builds deploys the main branch. Only `public/` ships. Keep th
 
 ## Media
 
-The art and game footage belong to Random Realm. The 30-second preview combines the parkour and arena recordings. Use the public Steam page for access to the playtest. The island is a standalone browser activity and does not read or write game saves.
+The art and game footage belong to Random Realm. The 30-second preview combines the parkour and arena recordings. Use the public Steam page for access to the playtest.

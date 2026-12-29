@@ -4,10 +4,8 @@ const all = selector => [...document.querySelectorAll(selector)];
 const translations = all('[data-zh]').map(node => [node, node.textContent]);
 const labels = {
   '#copy': ['Copy link','复制官网链接'], '#toggle': ['Menu','菜单'],
-  '#undo-btn': ['Undo','撤销'], '#reset-btn': ['Reset island','重置浮岛'],
   '#prev': ['Previous screenshot','上一张'], '#next': ['Next screenshot','下一张'],
   '#close': ['Close video','关闭视频'], '#menu': ['Main','主导航'],
-  '#island': ['Island builder','浮岛建造'], '.palette': ['Building tools','建造工具'],
   '.down': ['About Random Realm','关于 Random Realm'], '.gallery': ['Gameplay screenshots','实机截图']
 };
 const shots = [
@@ -18,7 +16,6 @@ const shots = [
   ['arena','In the arena','竞技场']
 ];
 let shot = 0;
-let pieces = 0;
 let zh = /^zh\b/i.test(navigator.language);
 try {
   const pref = localStorage.getItem('rr.language');
@@ -33,9 +30,6 @@ function showShot(index) {
   $('.caption').textContent = $('#scene').alt = item[zh ? 2 : 1];
   $('.counter').textContent = String(shot + 1).padStart(2, '0') + ' / ' + String(shots.length).padStart(2,'0');
   all('.ticks i').forEach((el,i) => el.classList.toggle('here', i === shot));
-}
-function updateCount() {
-  $('#count').textContent = zh ? '岛上有 ' + pieces + ' 件物品' : pieces + (pieces === 1 ? ' piece on the island' : ' pieces on the island');
 }
 function language() {
   document.documentElement.lang = zh ? 'zh-Hans' : 'en';
@@ -57,7 +51,6 @@ function language() {
     if (el.hasAttribute('title')) el.title = value;
   }
   showShot(shot);
-  updateCount();
 }
 language();
 $('#language').onclick = () => {
@@ -138,16 +131,3 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     $('.motes').append(dot);
   }
 }
-const island = window.createIsland($('#island'), state => {
-  pieces = state.placed;
-  updateCount();
-  $('#undo-btn').disabled = !state.canUndo;
-  $('#reset-btn').disabled = !state.canUndo;
-});
-const palette = all('[data-piece]');
-for (const btn of palette) btn.onclick = () => {
-  island.select(btn.dataset.piece);
-  palette.forEach(item => item.setAttribute('aria-pressed', String(item === btn)));
-};
-$('#undo-btn').onclick = () => island.undo();
-$('#reset-btn').onclick = () => island.reset();
