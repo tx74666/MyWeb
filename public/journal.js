@@ -168,6 +168,7 @@ async function refresh(force = false) {
   busy = true;
   showStatus();
   try {
+    if (!issue && offline) await loadSaved();
     const next = await fetchIssue(source + '?minute=' + Math.floor(lastCheck / 60000), issue);
     if (next.revision !== previousRelease && next.revision !== issue?.revision) {
       issue = next;
@@ -184,20 +185,22 @@ async function refresh(force = false) {
   }
 }
 
-async function start() {
+async function loadSaved() {
   try {
     bundled = await fetchIssue('/journal.json');
     issue = bundled;
-    try {
-      const cached = JSON.parse(localStorage.getItem(cacheKey));
-      if (cached?.base === bundled.revision && cached.issue?.revision !== previousRelease)
-        issue = validate(cached.issue, bundled);
-    } catch {}
-    showList();
-    showStatus();
-  } catch {
-    await refresh(true);
-  }
+  } catch { /* The public feed or a previously cached issue may still be available. */ }
+  try {
+    const cached = JSON.parse(localStorage.getItem(cacheKey));
+    if (cached?.issue && (!bundled || cached.base === bundled.revision) &&
+        cached.issue.revision !== previousRelease) issue = validate(cached.issue, bundled);
+  } catch { /* Browser storage is optional. */ }
+  if (issue) showList();
+}
+
+async function start() {
+  await loadSaved();
+  showStatus();
   retry.onclick = () => refresh(true);
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;
