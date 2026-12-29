@@ -84,9 +84,11 @@ document.addEventListener('keydown', e => {
 });
 const links = all('#menu a');
 const sections = links.slice(1).map(a => $(a.hash));
+const hero = $('.hero');
 function followScroll() {
   let active = 0;
-  sections.forEach((el,i) => { if (el.getBoundingClientRect().top <= innerHeight * .39) active = i + 1; });
+  const threshold = Math.min(innerHeight * .39, hero.offsetHeight);
+  sections.forEach((el,i) => { if (el.getBoundingClientRect().top <= threshold) active = i + 1; });
   if (scrollY + innerHeight >= document.documentElement.scrollHeight - 8) active = links.length - 1;
   if (links[active].hasAttribute('aria-current')) return;
   links.forEach((a,i) => i === active ? a.setAttribute('aria-current','location') : a.removeAttribute('aria-current'));

@@ -4,7 +4,7 @@ Violet Meteor Studio's public game portal. The English and Simplified Chinese pa
 
 ## Preview
 
-Run `npx wrangler@4 dev --local` from the repository root. Open the local URL printed by Wrangler. Check the redirect from the root, navigation between Home, About and Community, language selection, film playback, five screenshots and the Steam links at desktop and mobile widths.
+Run `npx wrangler@4 dev --local` from the repository root. Open the local URL printed by Wrangler. Check the redirect from the root, navigation between Home, About and Community, language selection, film playback, five screenshots and the community links at desktop and mobile widths. Verify that Join Discord opens the server invite and that Randy’s Discord, YouTube and X links each open the individual profile. Check both Steam Playtest and Steam Discussions.
 
 ## Deployment
 
