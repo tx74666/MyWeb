@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171c39">
+  <title>Charts · RR Portal</title>
+  <meta name="application-name" content="RR Portal">
+  <meta name="apple-mobile-web-app-title" content="RR Portal">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="icon" href="/media/portal-64.png" type="image/png" sizes="64x64">
+  <link rel="manifest" href="/portal.webmanifest">
+  <link rel="stylesheet" href="charts.css">
+  <script defer src="charts.js"></script>
+</head>
+<body>
+<header>
+  <div class="shell">
+    <a class="brand" href="/random-realm/"><img src="/media/portal-64.png" alt="" width="36" height="36">RR Portal</a>
+    <nav>
+      <a href="#models" data-zh="模型预测">AI forecasts</a>
+      <a href="#team" data-zh="团队分工">Team workload</a>
+    </nav>
+    <div class="utilities">
+      <button id="language" type="button">中文</button>
+      <a class="back" href="/random-realm/#journal"><span aria-hidden="true">←</span> <span data-zh="返回官网">Random Realm</span></a>
+    </div>
+  </div>
+</header>
+<main class="shell">
+  <section id="models" aria-labelledby="models-title">
+    <div class="intro">
+      <div>
+        <h1 id="models-title"><a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener">Artificial Analysis Intelligence Index <span aria-hidden="true">↗</span></a></h1>
+        <p data-zh="v5.1.1 综合九项评测。实测取自 2026 年 12 月 30 日的 AA 榜单。带斜纹的柱子是 RR Portal 独立预测。">Version 5.1.1 combines nine evaluations. AA scores are from 30 Dec 2026. Striped columns show independent RR Portal forecasts.</p>
+      </div>
+      <div class="toolbar">
+        <div class="segmented" id="views" role="group" aria-labelledby="models-title">
+          <button data-view="focus" data-zh="精选">Highlights</button>
+          <button data-view="results" data-zh="AA 实测">AA scores</button>
+          <button data-view="forecast" data-zh="预测">Forecasts</button>
+          <button data-view="all" data-zh="全部">All</button>
+        </div>
+        <label class="provider"><span data-zh="机构">Developer</span><select id="company"></select></label>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="chart-tools">
+        <div class="legend">
+          <span id="private-key" data-zh="无公开 API">No publicly available API</span>
+          <span id="forecast-key" data-zh="RR Portal 预测">RR Portal forecast</span>
+        </div>
+        <div id="scenarios" class="segmented" role="group" aria-labelledby="forecast-key">
+          <button data-point="low" data-zh="下限">Low</button>
+          <button data-point="score" data-zh="中点">Midpoint</button>
+          <button data-point="high" data-zh="上限">High</button>
+        </div>
+      </div>
+      <div class="plot">
+        <div class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <div id="window"><div id="columns" role="group" aria-labelledby="models-title"></div></div>
+        <div id="tooltip" hidden></div>
+      </div>
+      <div class="scroll-tools" hidden>
+        <button id="prev" aria-label="Previous columns">←</button>
+        <span id="count"></span>
+        <button id="next" aria-label="Next columns">→</button>
+      </div>
+      <div id="detail" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <div class="notes">
+      <p data-zh="点按柱子可查看模型设置或预测区间。按当前分数降序排列，预测值显示到一位小数。不同代号可能指向同一个模型。">Select a column for test settings or a forecast range. Columns rank by the selected score. Some codenames may refer to the same model.</p>
+      <div class="sources"><a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener" data-zh="AA 榜单 ↗">AA leaderboard ↗</a><a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener" data-zh="评分方法 ↗">Methodology ↗</a></div>
+    </div>
+  </section>
+  <section id="team" aria-labelledby="team-title" hidden>
+    <div class="intro">
+      <div>
+        <p class="kicker">Random Realm <span>·</span> Violet Meteor Studio</p>
+        <h1 id="team-title" data-zh="谁在做 Random Realm？">Who builds Random Realm?</h1>
+        <p data-zh="对比 Randy 估计的当前工作量和他希望达到的分工。">Compare Randy’s estimate of today’s workload with his ideal split.</p>
+      </div>
+    </div>
+    <div class="panel team-panel">
+      <div class="toolbar">
+        <div class="segmented" id="splits" role="group" aria-labelledby="team-title">
+          <button data-split="now" data-zh="当前估计">Today</button>
+          <button data-split="goal" data-zh="理想分工">Ideal split</button>
+        </div>
+        <span class="total" data-zh="总计 100%">Total 100%</span>
+      </div>
+      <div id="cast"></div>
+      <div id="shares" aria-hidden="true"></div>
+      <div id="comparison" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <div class="notes">
+      <p data-zh="COSHA 代表 Randy。其他角色用来演示分工，实际人选尚未确定。比例来自个人估计，未统计工时。">COSHA represents Randy. The other characters illustrate possible roles. Shares are estimates, with no individual assignments or tracked hours.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

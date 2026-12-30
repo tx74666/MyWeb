@@ -196,13 +196,19 @@ h3 + .legacy::before{top:50%;height:50%}
 #folio{font:italic 16px var(--serif);color:var(--muted)}
 .journal-status{min-height:44px;margin-top:20px;display:flex;align-items:center;justify-content:center;gap:12px;font-size:14px;color:#564940}
 #retry-journal{text-decoration:underline;min-height:44px}
+.journal-status:has(#journal-status:empty){display:none}
+.chart-links,.chart-links a{display:flex;align-items:center;justify-content:center}
+.chart-links{gap:clamp(12px,4vw,32px);margin:27px auto 4px;flex-wrap:wrap}
+.chart-links a{gap:7px;min-height:44px;font-weight:600;color:#554484;font-size:14px}
+.chart-links a:hover{text-decoration:underline;text-underline-offset:5px}
+.chart-links svg{width:18px;height:18px}
 @media(max-width:1080px) {
   #entries .legacy{padding-left:20px;gap:6px}
   .legacy small{flex-basis:111px}
   #entries button{font-size:14px}
   .contents{padding-inline:22px}
 }
-@media(max-width:875px) {
+@media(max-width:875px), (max-width:1080px) and (max-height:520px) and (pointer:coarse) {
   .book{display:block;max-width:650px;margin-inline:auto;border-radius:10px}
   .contents,#reader{height:auto;border-radius:inherit;border:none;background:var(--sheet)}
   .book.reading .contents{display:none}
@@ -214,16 +220,29 @@ h3 + .legacy::before{top:50%;height:50%}
   #entry-heading{margin-top:14px}
   .bookmark{height:58px}
   #entry-body{font-size:16px;line-height:1.65}
+  @media(max-height:520px) {
+    #reader{height:calc(100svh - 104px);padding-block:4px}
+    #return-list{margin:0}.bookmark{height:44px;padding:5px}
+    #reader .turn-page{margin:0;padding:0}
+  }
+}
+@media(max-width:730px) {
+  #journal .wrap{padding-inline:4px}
+  #journal{padding-block:36px 8px}
+  #entries button{font-size:15px}
+  #entries .legacy{padding-left:25px;gap:8px}
+  .legacy small{flex-basis:108px}
 }
 @media(max-width:540px) {
   #journal-heading{font-size:clamp(25px,8vw,32px);gap:10px;margin-bottom:24px}
-  #entries .legacy{padding-block:5px}
-  .contents{padding:15px 18px}
-  #entries .legacy{flex-direction:column;align-items:start;gap:0}
-  .legacy small{flex:auto}
+  .contents{padding:15px 16px}
   .categories button{font-size:16px}
   #entry-heading,#entry-heading:lang(zh){font-size:25px}
   .turn-page button{gap:3px;font-size:13px}
   .turn-page{margin-top:6px;padding-top:4px}
   #folio{font-size:14px}
+}
+@media(max-width:374px) {
+  #entries .legacy{flex-direction:column;align-items:start;gap:2px;padding-block:6px}
+  .legacy small{flex:auto}
 }

@@ -1,0 +1,11 @@
+{
+  "name": "RR Portal",
+  "short_name": "RR Portal",
+  "lang": "en",
+  "start_url": "/random-realm/",
+  "theme_color": "#171c39",
+  "icons": [
+    { "src": "/media/portal-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/media/portal-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

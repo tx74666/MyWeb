@@ -9,7 +9,7 @@ const reader = find('#reader');
 const pane = find('#entry-scroll');
 const status = find('#journal-status');
 const retry = find('#retry-journal');
-const narrow = matchMedia('(max-width: 875px)');
+const narrow = matchMedia('(max-width: 875px), (max-width: 1080px) and (max-height: 520px) and (pointer: coarse)');
 const local = (en, cn) => document.documentElement.lang === 'zh-Hans' ? cn : en;
 const day = () => new Date().toISOString().slice(0,10);
 const number = n => String(n).padStart(2,'0');
@@ -148,6 +148,15 @@ reader.onkeydown = event => {
 pane.onscroll = trackReading;
 new ResizeObserver(trackReading).observe(pane);
 narrow.addEventListener('change',showList);
+// Rotation can move the reader off screen before the new layout settles.
+let readingVisible = false;
+new IntersectionObserver(([entry]) => {
+  readingVisible = entry.intersectionRatio >= .5;
+}, {threshold:.5}).observe(reader);
+matchMedia('(orientation: landscape)').addEventListener('change',() => {
+  if (opened && narrow.matches && readingVisible)
+    book.scrollIntoView({block:'start',behavior:'instant'});
+});
 document.addEventListener('languagechange',() => { showList(); showStatus(); });
 
 // The previous public issue predates the combined Updates tab and the new articles.
