@@ -8,16 +8,20 @@ const day = '2026-12-30';
 
 test('the public snapshot contains only the approved bilingual edition', () => {
   const {entries} = validate(bundled);
-  assert.equal(entries.length, 12);
+  assert.equal(entries.length, 11);
   const en = contents(entries, false, day);
   const zh = contents(entries, true, day);
   assert.deepEqual(en.updates.map(entry => entry.date), [
-    '2026-12-27','2026-12-20','2025.08','2025.12 – 2026.02','2026.04',
-    '2026.09 – 2026.10','2026.11','2026.11','2026.12'
+    '2026-12-27','2026-12-20','2025.08','2026.02','2026.04',
+    '2026.11','2026.11','2026.12'
+  ]);
+  assert.deepEqual(en.updates.slice(2).map(entry => entry.title), [
+    'Steam Playtest','Looking for Teammates','Developer Space','Collaboration Plan',
+    'First Parkour Course','Official Website'
   ]);
   assert.deepEqual(zh.updates.slice(2).map(entry => entry.title), [
-    'Steam 测试版上线','寻找开发伙伴','开发者空间雏形','第一份正式协作计划',
-    '团队共同开发','第一条完整跑酷赛道','官方网站建成'
+    'Steam 测试版上线','寻找开发伙伴','开发者空间雏形','协作计划',
+    '第一条完整跑酷赛道','官方网站建成'
   ]);
   assert.deepEqual(en.articles.map(entry => entry.title), ['What Random Realm Stands For','How We See AI','Trust']);
   assert.deepEqual(zh.articles.map(entry => entry.title), ['这个游戏代表什么','我们如何看待 AI','信任']);

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "6f958116c7fe47f5a462def3901e8110",
+  "revision": "a66d0aa01cc743768576d820f26d0667",
   "entries": [
     {
       "id": "9a363bb0c62b4025b13c3a151ca3e770",
@@ -26,9 +26,9 @@
     {
       "id": "d6028978223059529a894c064968d9a0",
       "section": "news",
-      "date": "2025-12-01",
+      "date": "2026-02-01",
       "title": "Looking for Teammates",
-      "body": "[Legacy]\n[Until 2026-02]\nWe started looking for people who wanted to make this game with us.\n\n[中文]\n寻找开发伙伴\n我们开始寻找愿意一起做这款游戏的伙伴。"
+      "body": "[Legacy]\nWe started looking for people who wanted to make this game with us.\n\n[中文]\n寻找开发伙伴\n我们开始寻找愿意一起做这款游戏的伙伴。"
     },
     {
       "id": "0688f9e70f705cac9840cc0023a2dd30",
@@ -40,16 +40,9 @@
     {
       "id": "2e232498b8fb56c294a975fc0170f3c3",
       "section": "news",
-      "date": "2026-09-01",
-      "title": "First Collaboration Plan",
-      "body": "[Legacy]\n[Until 2026-10]\nWe put our plans for working together in writing for the first time.\n\n[中文]\n第一份正式协作计划\n我们第一次把彼此如何分工、怎样配合写成了一份正式计划。"
-    },
-    {
-      "id": "4083106f814e50cebfae5271b45f2b2a",
-      "section": "news",
       "date": "2026-11-01",
-      "title": "Building Together",
-      "body": "[Legacy]\nWe began developing Random Realm as a team.\n\n[中文]\n团队共同开发\n我们开始以团队的方式共同开发 Random Realm。"
+      "title": "Collaboration Plan",
+      "body": "[Legacy]\nWe wrote down how we would divide the work.\n\n[中文]\n协作计划\n我们写下了各自的分工。"
     },
     {
       "id": "9457e02df96f5678b114624a838a5be3",
