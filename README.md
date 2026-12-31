@@ -1,12 +1,12 @@
 # Random Realm
 
-Violet Meteor Studio's public game portal. The English and Simplified Chinese pages share one static entry point under `public/random-realm/`. The site uses no account or server-side storage.
+Violet Meteor Studio's public game portal lives at https://randomrealm.pages.dev/. The English and Simplified Chinese pages share `public/index.html`. The site uses no account or server-side storage.
 
 ## Preview
 
 The `#randy` section introduces the creator before the personal links. Check that the bio and heading switch languages together and that the three links stay visible on narrow screens.
 
-Run `npx wrangler@4 dev --local` from the repository root. Open the local URL printed by Wrangler. Check the redirect from the root, navigation between Home, About, Journal and Community, language selection, film playback, five screenshots and the community links at desktop and mobile widths. Verify that Join Discord opens the server invite and that Randy’s Discord, YouTube and X links each open the individual profile. Check both Steam Playtest and Steam Discussions.
+Run `npx wrangler@4 pages dev public` from the repository root. Open the local URL printed by Wrangler. Check the homepage at `/`, navigation between Home, About, Journal and Community, language selection, film playback, five screenshots and the community links at desktop and mobile widths. Verify that Join Discord opens the server invite and that Randy’s Discord, YouTube and X links each open the individual profile. Check both Steam Playtest and Steam Discussions.
 
 ## Journal
 
@@ -18,7 +18,9 @@ Run `node --test tests/journal.test.mjs` with Node 24. At `#journal` check both 
 
 ## Deployment
 
-Cloudflare Workers Builds deploys the main branch. Only `public/` ships. Keep the Worker identifier in `wrangler.jsonc` synchronized with the connected service. When changing the host, update the share image in the homepage and the Console shortcut together.
+Publish the contents of `public/` to the production branch of the Cloudflare Pages Direct Upload project `randomrealm`. Put `index.html` at the archive root. A Git push alone does not publish Pages. Verify the homepage, charts, manifest and mobile icons at https://randomrealm.pages.dev/ after each release.
+
+The separate Workers build keeps public routes and version previews disabled in `wrangler.jsonc`. Keep both flags disabled.
 
 ## Media
 
